@@ -1,0 +1,26 @@
+--index-url https://download.pytorch.org/whl/cu128
+torch==2.7.0+cu128
+torchvision==0.22.0+cu128
+torchaudio==2.7.0+cu128
+torchsde
+xformers==0.0.30
+pillow
+einops
+safetensors
+huggingface_hub
+transformers
+numpy
+requests
+psutil
+scipy
+comfyui-frontend-package
+urllib3<2.0.0
+onnxruntime-gpu
+piexif
+segment_anything
+facexlib
+insightface
+ftfy
+timm
+triton
+llama-cpp-python==0.3.16
